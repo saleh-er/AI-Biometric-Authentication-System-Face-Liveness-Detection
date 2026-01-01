@@ -1,0 +1,21 @@
+# Environnement virtuel
+venv/
+.env
+
+# Python (fichiers temporaires)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Modèles et Données lourdes
+*.pt
+*.h5
+data/logs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
